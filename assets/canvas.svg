@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="44" viewBox="0 0 28 22" shape-rendering="crispEdges">
+  <title>原型画布</title>
+  <path fill="#282541" d="M2 2h17v1h1v15h-1v1H2v-1H1V3h1z"/>
+  <path fill="#ff8748" d="M2 3h17v3H2z"/>
+  <path fill="#ffffdf" d="M3 4h1v1H3zm2 0h1v1H5zm2 0h1v1H7zM2 7h17v10H2z"/>
+  <path fill="#b2c5d8" d="M2 16h17v2H2zM9 9h6v1H9zm0 2h4v1H9z"/>
+  <path fill="#ea5441" d="M4 9h4v5H4z"/>
+  <path fill="#282541" d="M12 10h2v1h2v1h2v1h2v1h2v2h-3v1h1v1h1v2h-1v1h-2v-1h-1v-1h-1v-1h-1v2h-2v-4h-1z"/>
+  <path fill="#ffce56" d="M13 11h1v1h2v1h2v1h2v1h-3v2h1v1h1v1h-1v-1h-1v-1h-2v1h-1v-3h-1z"/>
+</svg>

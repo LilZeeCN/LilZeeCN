@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="44" viewBox="0 0 28 22" shape-rendering="crispEdges">
+  <title>视频播放器</title>
+  <path fill="#282541" d="M6 1h2v2h2v2h2V4h2V2h2v2h-2v2h6v1h1v12h-2v2h-3v-2H6v2H3v-2H1V7h1V6h7V4H7V3H6z"/>
+  <path fill="#fbad35" d="M2 7h18v11H2z"/>
+  <path fill="#ffe38a" d="M2 7h18v1H2zM2 8h1v9H2z"/>
+  <path fill="#d85f39" d="M2 17h18v1H2zM19 8h1v9h-1z"/>
+  <path fill="#282541" d="M4 9h11v7H4zM16 9h2v2h-2zm0 3h2v2h-2z"/>
+  <path fill="#455883" d="M5 10h9v5H5z"/>
+  <path fill="#fff2c1" d="M8 10h1v1h2v1h2v1h-2v1H9v1H8z"/>
+</svg>

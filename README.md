@@ -1,45 +1,28 @@
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-header-dark.svg">
-  <img src="./assets/editorial-header-light.svg" alt="LilZee — Less friction. More learning. CS student exploring AI and education." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/flight-night.svg">
+  <img src="./assets/flight-day.svg" width="100%" alt="LilZee · 戴着飞行镜的橘猫驾驶红色小飞机飞过湖面">
 </picture>
+</p>
 
-我是 Zee，CS 在读。我在做两件事：让 **AI Agent 接入真实工具、把事做完**，也让 **AI 陪人把学习坚持下去**。
+嗨，我是 **Zee**，计算机专业在读。我给 AI 写工具，也用 AI 帮自己学东西。
 
-[关于我](https://github.com/LilZeeCN) · [全部仓库](https://github.com/LilZeeCN?tab=repositories) · [发邮件](mailto:2453972231@qq.com)
+### 开源项目
+
+<a href="https://github.com/LilZeeCN/zee-rp"><img align="left" width="56" height="44" src="./assets/canvas.svg" alt="原型画布"></a> **[zee-rp](https://github.com/LilZeeCN/zee-rp)**　[▶ 宣传片](https://github.com/LilZeeCN/zee-rp#film)　[工作台 ↗](https://lilzeecn.github.io/zee-rp/)<br>让 AI 生成原生 `.rp` 文件，直接在 Axure 里改文字、按钮和交互。
+
+<a href="https://github.com/LilZeeCN/zee-tutor"><img align="left" width="56" height="44" src="./assets/notebook.svg" alt="课程笔记"></a> **[zee-tutor](https://github.com/LilZeeCN/zee-tutor)**　<sub>Claude Code Skill</sub><br>把课程、练习和进度写进 Markdown 笔记，换个对话也能接着学。
+
+<a href="https://github.com/LilZeeCN/youtube-summary"><img align="left" width="56" height="44" src="./assets/player.svg" alt="视频播放器"></a> **[youtube-summary](https://github.com/LilZeeCN/youtube-summary)**　<sub>Chrome 扩展</sub><br>给 YouTube 和 B 站视频做摘要和导图，点时间戳跳回原片。
+
+<a href="https://github.com/LilZeeCN/agy-argon-bridge"><img align="left" width="56" height="44" src="./assets/bridge.svg" alt="本地桥接"></a> **[agy-argon-bridge](https://github.com/LilZeeCN/agy-argon-bridge)**　<sub>Python</sub><br>让 Antigravity CLI 通过 Vertex AI 调用模型，支持工具调用和账号切换。
+
+### 学习与贡献
+
+- [DeepTutor](https://github.com/HKUDS/DeepTutor)　让解析器在读取 JSON 前跳过模型的思考段落。[PR #1388](https://github.com/HKUDS/DeepTutor/pull/1388) 已合并。
+- [lexiary](https://github.com/LilZeeCN/lexiary)　Android 生词本。阅读时选中单词，查完就能收藏。
+- [cs61b-cn](https://github.com/LilZeeCN/cs61b-cn)　UC Berkeley 数据结构课 CS 61B 的中文版骨架代码。
 
 ---
 
-### Selected Work
-
-| 项目 | 一句话 | 做什么 | 技术 |
-| :--- | :--- | :--- | :--- |
-| **[zee-rp](https://github.com/LilZeeCN/zee-rp)** | 让 AI 画出原型，在 Axure 里继续改。 | 能读写、生成原生 Axure `.rp` 的引擎与 MCP server：用 RP/1 源码描述页面与交互，编译出能接着改的 `.rp`；也能读改已有工程、按截图重建布局。 | 开源引擎 · MCP Server · MIT |
-| **[agy-argon-bridge](https://github.com/LilZeeCN/agy-argon-bridge)** | 把 Antigravity CLI 接到 Vertex AI 的旗舰模型。 | 本地桥接服务：协议转换与企业级鉴权接入 `gemini-4-argon`，支持完整 Tool Calling、多账号轮换与长思考守护。 | Python · Vertex AI |
-| **[youtube-summary](https://github.com/LilZeeCN/youtube-summary)** | 看完视频，带走可回看的知识。 | Chrome 扩展：为 YouTube / B 站生成带时间戳的总结、可点击导图与追问对话，并用跨视频长期记忆把看过的内容连起来。 | JavaScript · Chrome 扩展 |
-| **[zee-tutor](https://github.com/LilZeeCN/zee-tutor)** | 让课程不止停在对话里。 | Claude Code 学习 Skill：按目标与证据规划课程，把章节、练习、测评与进度沉淀为 Markdown Wiki。 | Python · Claude Code Skill |
-
----
-
-### 一条主线
-
-> 让 AI 接入真实工具，也让 AI 学会如何教学。
-
-- **[DeepTutor](https://github.com/HKUDS/DeepTutor)** — 参与 40k+ stars 的开源 AI 教学平台，[PR #1388](https://github.com/HKUDS/DeepTutor/pull/1388) 已合并
-- **[lexiary](https://github.com/LilZeeCN/lexiary)** — Android 生词手账：读到哪，记到哪
-- **[cs61b-cn](https://github.com/LilZeeCN/cs61b-cn)** — UC Berkeley CS 61B 数据结构中文版骨架代码
-
-### 最近在忙什么
-
-<!--START_SECTION:activity-->
-1. ❌ Closed issue [#2](https://github.com/LilZeeCN/zee-rp/issues/2) in [LilZeeCN/zee-rp](https://github.com/LilZeeCN/zee-rp)
-2. ❌ Closed issue [#1](https://github.com/LilZeeCN/zee-rp/issues/1) in [LilZeeCN/zee-rp](https://github.com/LilZeeCN/zee-rp)
-3. 💪 Opened PR [#4](https://github.com/LilZeeCN/zee-rp/pull/4) in [LilZeeCN/zee-rp](https://github.com/LilZeeCN/zee-rp)
-<!--END_SECTION:activity-->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LilZeeCN/LilZeeCN/anim/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LilZeeCN/LilZeeCN/anim/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/LilZeeCN/LilZeeCN/anim/github-contribution-grid-snake.svg">
-</picture>
-
-<sub>Built with curiosity. Shared with you. &nbsp;/&nbsp; <a href="mailto:2453972231@qq.com">Say hello ↗</a></sub>
+[全部仓库 ↗](https://github.com/LilZeeCN?tab=repositories&sort=updated)　·　[给我写信](mailto:2453972231@qq.com)
